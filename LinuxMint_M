@@ -1,0 +1,15 @@
+Ты агент B проекта shadowcalc-builder. Перед работой прочитай AGENTS.md
+в корне репозитория и MEMORY.md.
+
+1. git fetch origin
+2. git checkout design/m12
+3. git pull origin design/m12
+4. Собери APK:
+   buildozer -v android debug --allow-minsdk-ndkapi-mismatch
+   (или запусти workflow build.yml через gh)
+5. Установи APK на Samsung M-12 и проверь: GPS, ручные координаты,
+   поиск города, шест 1 м/свой, ввод тени, кнопку «РАСЧЁТ».
+
+Запрещено менять функции calc, update_zenith, start_gps, got_fix,
+retry_gps, nearest_city. В main не мержить.
+Отчёт: имя APK, что работает, какие замечания.
